@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Mohini 👋  
 
-<!--
-**Mohini-vashisth/Mohini-vashisth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building with code and curiosity — exploring AI, Deep Learning, and everything in between.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 About Me  
+- Computer Science undergrad at Manipal University Jaipur  
+- Passionate about applied AI — from vision to language models  
+- Love clean code, simple design, and projects that make impact  
+
+---
+
+### ⚙️ Tech Stack  
+`Python` · `C++` · `PyTorch` · `TensorFlow` · `FastAPI` · `OpenCV` · `Librosa`  
+`SQL` · `MongoDB` · `Docker` · `Git`  
+
+---
+
+### 📂 Featured Work  
+- [**VeriFace**](https://github.com/Mohini-vashisth/VeriFace) – Deepfake Detection using CNN + Audio Ensemble  
+- [**LexiLite**](https://github.com/Mohini-vashisth/LexiLite) – Legal Clause Classification with Sentence-BERT  
+- [**InclusiveSpeech**](https://github.com/Mohini-vashisth/InclusiveSpeech) – Dysarthric Speech Correction with Whisper + T5  
+
+---
+
+### 🌐 Connect  
+[LinkedIn](https://www.linkedin.com/in/mohini-vashisth-538a05259) · [GitHub](https://github.com/Mohini-vashisth)
