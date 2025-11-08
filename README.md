@@ -1,6 +1,6 @@
 # Hi, I'm Mohini 👋  
 
-Building with code and curiosity — exploring AI, Deep Learning, and everything in between.  
+Building with code and curiosity — exploring AI, Software Engineering, and everything in between. 
 
 ---
 
