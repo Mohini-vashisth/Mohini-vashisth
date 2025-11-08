@@ -6,8 +6,9 @@ Building with code and curiosity — exploring AI, Software Engineering, and eve
 
 ### 🧠 About Me  
 - Computer Science undergrad at Manipal University Jaipur  
-- Passionate about applied AI — from vision to language models  
-- Love clean code, simple design, and projects that make impact  
+- Passionate about building scalable, intelligent systems  
+- I enjoy designing software and applying AI to solve real-world problems  
+- Love clean code, minimal design, and meaningful impact
 
 ---
 
